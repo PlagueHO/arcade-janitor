@@ -12,9 +12,7 @@ unmaintained = "all"
 unsound = "all"
 yanked = "deny"
 unused-ignored-advisory = "deny"
-ignore = [
-    { id = "RUSTSEC-2026-0543", reason = "rmcp still requires chrono; remove after a compatible released SDK fix. Track https://github.com/PlagueHO/arcade-janitor/issues/41", expiry = "2026-12-20", allow = ["rmcp@3.11.0", "schemars@1.2.3"] },
-]
+ignore = []
 
 [licenses]
 include-dev = true
