@@ -217,13 +217,6 @@ keeps these constraints explicit:
 | `matchit` | 0.8.4 | The latest `axum` 0.8.9 requires exactly 0.8.4, so Cargo rejects 0.8.6. |
 | `generic-array` | 0.14.7 | `crypto-common` 0.1.7 requires exactly 0.14.7 through Axum's SHA-1 dependency, so Cargo rejects 0.14.9. |
 | VitePress | 2.0.0-alpha.21 | This is the newest VitePress 2 preview. The maintainer approved keeping compatible previews. Migration to beta and stable is tracked in [#42](https://github.com/PlagueHO/arcade-janitor/issues/42). |
-| `chrono` | 0.4.45 | The CLI now uses `jiff` 1.0.1. `rmcp` 3.11.0 and `schemars` 1.2.3 still require `chrono`. [RUSTSEC-2026-0543](https://rustsec.org/advisories/RUSTSEC-2026-0543.html) has one approved exception limited to these exact direct parent versions, expiring on 2026-12-20. Removal is tracked in [#41](https://github.com/PlagueHO/arcade-janitor/issues/41). |
-
-The `chrono` finding is an unmaintained-package advisory, not evidence of an
-exploitable vulnerability in ArcadeJanitor. Adopt a compatible released fix
-from [modelcontextprotocol/rust-sdk#1474](https://github.com/modelcontextprotocol/rust-sdk/pull/1474),
-then remove the exception and verify that `chrono` is absent from the full
-dependency graph. Do not use an unreleased fork or disable other advisory checks.
 
 The CLI uses `jiff` to format source modification times in the local time
 zone. It keeps whole seconds and a numeric UTC offset, including daylight

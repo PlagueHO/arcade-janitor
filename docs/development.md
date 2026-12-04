@@ -61,11 +61,8 @@ Offline checks cannot detect advisories published after that fetch.
 See [contributor guidance](https://github.com/PlagueHO/arcade-janitor/blob/main/CONTRIBUTING.md#rust-dependency-policy)
 for license rules, exception approval, controlled tests, and deferred updates.
 The CLI now uses `jiff` for local source modification timestamps.
-The SDK still requires `chrono`. Its unmaintained advisory has one approved
-exception limited to the current `rmcp` and `schemars` parent versions,
-expiring on 2026-12-20. Removal is tracked in
-[#41](https://github.com/PlagueHO/arcade-janitor/issues/41).
-All other advisory and license checks remain active.
+The current dependency graph no longer requires `chrono`, so its former
+unmaintained advisory exception has been removed.
 
 ## Integration tests
 
