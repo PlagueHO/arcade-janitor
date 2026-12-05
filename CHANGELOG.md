@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Updated a yanked `pin-project-lite` dependency so dependency checks pass.
 - Fixed documentation directory links to require index pages and valid heading
   fragments while preserving repository directory links.
 - Fixed release preparation to reject changed assets, missing checksums, invalid
