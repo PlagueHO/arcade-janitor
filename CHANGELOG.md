@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Updated the locked `url` dependency to fix RUSTSEC-2026-0592.
+
 ### Fixed
 
 - Fixed documentation directory links to require index pages and valid heading
