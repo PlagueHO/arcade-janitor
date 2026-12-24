@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Updated `serde_json` to address three RustSec advisories and replaced yanked
+  `serde` dependencies to restore dependency checks.
 - Updated the vulnerable `url` and yanked `pin-project-lite` dependencies and
   removed an obsolete `chrono` advisory exception to restore dependency checks.
 - Fixed documentation directory links to require index pages and valid heading
